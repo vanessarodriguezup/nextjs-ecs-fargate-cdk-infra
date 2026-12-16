@@ -1,0 +1,5 @@
+node_modules
+cdk.out
+app/.next
+pnpm-lock.yaml
+test/__snapshots__
